@@ -1,0 +1,5 @@
+data/
+__pycache__/
+training/parity.json
+node_modules/
+desktop/app/

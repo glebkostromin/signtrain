@@ -1,0 +1,8 @@
+{
+  "name": "signtrain",
+  "productName": "signtrain",
+  "version": "1.0.0",
+  "description": "ASL trainer and fingerspelling translator",
+  "main": "main.js",
+  "license": "MIT"
+}
