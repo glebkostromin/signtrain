@@ -3,7 +3,7 @@
 **An in-browser trainer and fingerspelling translator for American Sign Language (ASL).**
 Point your webcam at your hand: signtrain tracks 21 hand landmarks, recognizes the ASL letter you are showing, and tells you which finger to fix.
 
-> 🔗 Live demo: `https://<your-github-username>.github.io/signtrain/` *(after you enable GitHub Pages, see below)*
+> 🔗 Live demo: `https://glebkostromin.github.io/signtrain/` *(after you enable GitHub Pages, see below)*
 
 ## Features
 
